@@ -589,9 +589,10 @@
         {
           "id": "mwn5rlqg39in",
           "text": "ask UE to make contact again with DCC planning",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-11-30T15:50:09.257Z"
         },
         {
           "id": "mwn5t5htkwc9",
