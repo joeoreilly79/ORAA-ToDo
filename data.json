@@ -2602,9 +2602,10 @@
         {
           "id": "mx2xhvzo1s7c",
           "text": "Meeting note tracker",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-01T16:19:47.823Z"
         }
       ]
     },
