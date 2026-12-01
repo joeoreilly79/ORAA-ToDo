@@ -633,6 +633,13 @@
           "priority": 5,
           "due": null,
           "completedAt": "2026-11-30T15:50:12.144Z"
+        },
+        {
+          "id": "mx4ius4qkftv",
+          "text": "Add EIA crew to teh meetings invite",
+          "done": false,
+          "priority": 5,
+          "due": null
         }
       ],
       "recurrence": null,
