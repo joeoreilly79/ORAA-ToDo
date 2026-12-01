@@ -639,7 +639,8 @@
           "text": "Add EIA crew to teh meetings invite",
           "done": false,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": null
         }
       ],
       "recurrence": null,
