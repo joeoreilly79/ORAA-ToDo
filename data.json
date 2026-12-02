@@ -2908,9 +2908,10 @@
         {
           "id": "mx2xkniabs2h",
           "text": "Review the Polo Grounds stuff",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-02T12:48:07.876Z"
         }
       ]
     },
