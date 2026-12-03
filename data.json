@@ -4444,8 +4444,8 @@
     {
       "id": "mwltxdu19gyck",
       "text": "ESTA Visa",
-      "done": false,
-      "completedAt": null,
+      "done": true,
+      "completedAt": "2026-12-03T06:49:57.100Z",
       "created": "2026-11-18T07:58:21.001Z",
       "project": "Personal",
       "priority": 5,
