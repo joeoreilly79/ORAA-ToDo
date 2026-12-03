@@ -637,10 +637,10 @@
         {
           "id": "mx4ius4qkftv",
           "text": "Add EIA crew to teh meetings invite",
-          "done": false,
+          "done": true,
           "priority": 5,
           "due": null,
-          "completedAt": null
+          "completedAt": "2026-12-03T07:16:12.821Z"
         },
         {
           "id": "mx780nwq2vzs",
