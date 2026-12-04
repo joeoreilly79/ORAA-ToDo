@@ -645,16 +645,18 @@
         {
           "id": "mx780nwq2vzs",
           "text": "GII meeting with Eason tomorrow at 9.00",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-04T06:54:06.653Z"
         },
         {
           "id": "mx781ij14dct",
           "text": "Add EIA crew to the next Wed meeting",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-04T06:54:06.712Z"
         }
       ],
       "recurrence": null,
