@@ -2922,9 +2922,10 @@
         {
           "id": "mx2xcsgg25ln",
           "text": "Pamela do teh convention",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-04T06:50:18.872Z"
         },
         {
           "id": "mx2xkniabs2h",
