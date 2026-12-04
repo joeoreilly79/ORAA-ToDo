@@ -4492,7 +4492,15 @@
       "priority": 4,
       "due": null,
       "recurrence": null,
-      "subtasks": []
+      "subtasks": [
+        {
+          "id": "mx8mk3mhcshn",
+          "text": "Chase Sheridans",
+          "done": false,
+          "priority": 5,
+          "due": null
+        }
+      ]
     },
     {
       "id": "mwsww8lmlv7yd",
