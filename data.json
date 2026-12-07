@@ -4612,9 +4612,10 @@
         {
           "id": "mwsxmenwuq5n",
           "text": "Get the LOI over the line today",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-07T07:03:17.664Z"
         },
         {
           "id": "mwsxn5jo0lpn",
