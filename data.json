@@ -4717,6 +4717,13 @@
           "done": false,
           "priority": 4,
           "due": null
+        },
+        {
+          "id": "mxcy66yi3mmv",
+          "text": "Input all emails, etc into Claude and do a report",
+          "done": false,
+          "priority": 5,
+          "due": null
         }
       ]
     }
