@@ -4764,9 +4764,10 @@
         {
           "id": "mxd2vhmj1tvn",
           "text": "Follow up on ESB meter - was it paid",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-07T11:16:02.447Z"
         }
       ]
     }
