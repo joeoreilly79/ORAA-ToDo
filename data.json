@@ -766,9 +766,10 @@
         {
           "id": "mxcx2iq10rac",
           "text": "DD13 for November",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-07T11:25:00.487Z"
         }
       ],
       "recurrence": null,
