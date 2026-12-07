@@ -1108,9 +1108,10 @@
         {
           "id": "mx2xuix8w7rz",
           "text": "review the info issued - chat P Horgan",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-07T06:56:55.187Z"
         },
         {
           "id": "mxcx3isej7rh",
