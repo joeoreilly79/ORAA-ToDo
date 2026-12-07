@@ -4699,6 +4699,18 @@
       "due": null,
       "recurrence": null,
       "subtasks": []
+    },
+    {
+      "id": "mxcy54gpt0y86",
+      "text": "NYC Trip",
+      "done": false,
+      "completedAt": null,
+      "created": "2026-12-07T07:26:07.321Z",
+      "project": "Personal",
+      "priority": 5,
+      "due": null,
+      "recurrence": null,
+      "subtasks": []
     }
   ],
   "projects": [
