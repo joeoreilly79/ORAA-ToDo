@@ -4548,9 +4548,10 @@
         {
           "id": "mx8mk3mhcshn",
           "text": "Chase Sheridans",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-07T09:13:19.570Z"
         }
       ]
     },
