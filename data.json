@@ -2326,9 +2326,10 @@
         {
           "id": "mt01ldwo3rx7",
           "text": "Overheating - need a session with E and the team",
-          "done": false,
+          "done": true,
           "priority": 4,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-14T09:40:10.529Z"
         },
         {
           "id": "mt01nhvybfsi",
