@@ -670,9 +670,10 @@
         {
           "id": "mxa3ydqbvhyi",
           "text": "D21 in tracker - the trees",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-14T09:50:36.539Z"
         }
       ],
       "recurrence": null,
