@@ -770,6 +770,13 @@
           "priority": 5,
           "due": null,
           "completedAt": "2026-12-07T11:25:00.487Z"
+        },
+        {
+          "id": "mxn3cx6hu4zw",
+          "text": "Planning fee of 80K - need to let Lapithus know this",
+          "done": false,
+          "priority": 5,
+          "due": null
         }
       ],
       "recurrence": null,
