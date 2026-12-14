@@ -1113,9 +1113,10 @@
         {
           "id": "mxcx3isej7rh",
           "text": "Chat Dave Hickey",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-14T09:51:12.382Z"
         }
       ],
       "recurrence": null,
