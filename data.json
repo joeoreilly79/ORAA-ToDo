@@ -548,13 +548,6 @@
           "completedAt": "2026-11-02T06:50:49.939Z"
         },
         {
-          "id": "mvqno38j1htb",
-          "text": "Taking in charge letters",
-          "done": false,
-          "priority": 5,
-          "due": null
-        },
-        {
           "id": "mvrtdxbh06n0",
           "text": "3DDB fee for including Cairn lands?",
           "done": true,
@@ -577,14 +570,6 @@
           "priority": 5,
           "due": null,
           "completedAt": "2026-11-10T06:50:17.280Z"
-        },
-        {
-          "id": "mwac9lq6gy8q",
-          "text": "Jamestown meeting notes tracker",
-          "done": false,
-          "priority": 5,
-          "due": null,
-          "completedAt": null
         },
         {
           "id": "mwn5rlqg39in",
