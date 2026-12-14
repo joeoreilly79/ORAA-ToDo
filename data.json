@@ -4786,6 +4786,18 @@
           "completedAt": "2026-12-07T11:16:02.447Z"
         }
       ]
+    },
+    {
+      "id": "mxn32hrqdlofc",
+      "text": "Techrete jobs",
+      "done": false,
+      "completedAt": null,
+      "created": "2026-12-14T09:41:44.438Z",
+      "project": "Sorrento",
+      "priority": 4,
+      "due": null,
+      "recurrence": null,
+      "subtasks": []
     }
   ],
   "projects": [
