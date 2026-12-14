@@ -654,16 +654,18 @@
         {
           "id": "mxa36wszrb03",
           "text": "Check in with 3DDB",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-14T09:50:29.009Z"
         },
         {
           "id": "mxa3qy9ldgi9",
           "text": "Check in with Brian - a lot of stuff open",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-14T09:50:31.476Z"
         },
         {
           "id": "mxa3ydqbvhyi",
