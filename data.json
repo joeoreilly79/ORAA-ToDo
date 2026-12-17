@@ -4693,8 +4693,8 @@
     {
       "id": "mxcy54gpt0y86",
       "text": "NYC Trip",
-      "done": false,
-      "completedAt": null,
+      "done": true,
+      "completedAt": "2026-12-17T07:31:33.059Z",
       "created": "2026-12-07T07:26:07.321Z",
       "project": "Personal",
       "priority": 5,
@@ -4704,37 +4704,42 @@
         {
           "id": "mxcy5ij48b8v",
           "text": "Print tickets, etc",
-          "done": false,
+          "done": true,
           "priority": 4,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-17T07:31:43.153Z"
         },
         {
           "id": "mxcy66yi3mmv",
           "text": "Input all emails, etc into Claude and do a report",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-17T07:31:40.903Z"
         },
         {
           "id": "mxcy6lox5ine",
           "text": "Prepare a agenda - bank monitoring style approach",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-17T07:31:42.568Z"
         },
         {
           "id": "mxd1zb04e92f",
           "text": "Booking Ref and check in",
-          "done": false,
+          "done": true,
           "priority": 4,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-17T07:31:43.686Z"
         },
         {
           "id": "mxd1zkhlm65r",
           "text": "US charger",
-          "done": false,
+          "done": true,
           "priority": 4,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-17T07:31:44.271Z"
         }
       ]
     },
