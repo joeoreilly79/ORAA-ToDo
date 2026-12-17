@@ -4584,9 +4584,10 @@
         {
           "id": "mxn3121m1yfz",
           "text": "Chase the steel package for SC",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-17T07:35:57.078Z"
         },
         {
           "id": "mxn365x2wfjq",
