@@ -1909,9 +1909,10 @@
         {
           "id": "mxn30cj22aum",
           "text": "Give Johnny a chaser on the TB",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-17T07:35:41.111Z"
         }
       ],
       "recurrence": null,
