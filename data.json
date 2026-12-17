@@ -3835,8 +3835,8 @@
     {
       "id": "mu3ol40pbeusv",
       "text": "Chat D Enright re ownership",
-      "done": false,
-      "completedAt": null,
+      "done": true,
+      "completedAt": "2026-12-17T07:41:39.995Z",
       "created": "2026-09-16T05:49:34.489Z",
       "project": "Curlews",
       "priority": 5,
