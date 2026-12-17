@@ -1342,9 +1342,10 @@
         {
           "id": "mwn5x6k1thmu",
           "text": "Get dimensions on drawings",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-17T07:42:04.033Z"
         }
       ],
       "recurrence": null,
