@@ -4511,8 +4511,8 @@
     {
       "id": "mwn6a0nu4y6cn",
       "text": "Christmas Gifting - make the list",
-      "done": false,
-      "completedAt": null,
+      "done": true,
+      "completedAt": "2026-12-17T07:33:17.303Z",
       "created": "2026-11-19T06:31:52.026Z",
       "project": "Personal",
       "priority": 4,
