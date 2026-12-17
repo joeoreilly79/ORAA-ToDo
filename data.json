@@ -4786,6 +4786,13 @@
           "priority": 5,
           "due": null,
           "completedAt": "2026-12-07T11:16:02.447Z"
+        },
+        {
+          "id": "mxr93c6ff4mg",
+          "text": "Set up call with KSN",
+          "done": false,
+          "priority": 5,
+          "due": null
         }
       ]
     },
