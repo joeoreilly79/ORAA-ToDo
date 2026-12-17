@@ -1121,9 +1121,10 @@
         {
           "id": "mxn3f9q86i45",
           "text": "Send note to Lapithus, schedule it to go on Wednesday",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-17T07:34:14.079Z"
         }
       ],
       "recurrence": null,
