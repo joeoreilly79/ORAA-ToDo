@@ -4615,9 +4615,10 @@
         {
           "id": "mxn365x2wfjq",
           "text": "Payment Run before Christmas",
-          "done": false,
+          "done": true,
           "priority": 5,
-          "due": null
+          "due": null,
+          "completedAt": "2026-12-18T07:40:41.197Z"
         }
       ]
     },
